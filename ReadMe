@@ -1,0 +1,9 @@
+# About Me
+
+This project is a .NET application designed for Windows platforms. It demonstrates modern .NET features and best practices.
+
+## How to Run
+
+To run the project, use the following command in your terminal:
+
+Windows platform - dotnet run -f net9.0-windows10.0.19041.0
